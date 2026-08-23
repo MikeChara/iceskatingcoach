@@ -6,6 +6,7 @@ import Bookings from "./PageComponents/Bookings";
 import SEO from "./Components/SEO";
 import Chantelle from "./Media/chantelle-ice-skating-lessons.jpg";
 import About from "./PageComponents/About";
+import FAQ from "./PageComponents/FAQ";
 
 // lazy-loaded page bits
 const Coaching = lazy(() => import("./PageComponents/Coaching"));
@@ -51,13 +52,29 @@ const App = () => {
     }
   }
 
-  // scroll to bottom when switching to gallery
+  // Scroll to the appropriate position when switching views
   useEffect(() => {
     if (CurrentView === "gallery" || CurrentView === "bookingsPage") {
-      window.scrollTo({ top: document.body.scrollHeight, behavior: "smooth" });
+      window.scrollTo({
+        top: document.body.scrollHeight,
+        behavior: "smooth",
+      });
+    }
+
+    if (CurrentView === "FAQ") {
+      const hero = document.getElementById("hero");
+      const header = document.querySelector(".header");
+
+      if (hero) {
+        const headerHeight = header?.offsetHeight ?? 0;
+
+        window.scrollTo({
+          top: hero.offsetTop + hero.offsetHeight - headerHeight,
+          behavior: "smooth",
+        });
+      }
     }
   }, [CurrentView]);
-
   function toggleMobileNav() {
     SetMobileNavOpen((prev) => !prev);
   }
@@ -88,6 +105,7 @@ const App = () => {
               <button onClick={() => navigateTo("bookingsPage")}>
                 Bookings
               </button>
+              <button onClick={() => navigateTo("FAQ")}>FAQ</button>
               <button onClick={() => navigateTo("gallery")}>Gallery</button>
             </div>
             {/* This random number is the unicode value for a burger-menu icon. Stop deleting it, it's not a typo. */}
@@ -143,6 +161,12 @@ const App = () => {
               <div className="gallery-page">
                 <h1 className="gallery-title">Gallery</h1>
                 <Gallery Images={IMAGE_ARRAY} Interval={5000} />
+              </div>
+            )}
+            {CurrentView === "FAQ" && (
+              <div className="FAQ-page">
+                <h1 className="FAQ-title">FAQ</h1>
+                <FAQ />
               </div>
             )}
 

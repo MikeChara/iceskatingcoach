@@ -6,7 +6,7 @@ function SEO() {
     "@context": "https://schema.org",
     "@type": "SportsActivityLocation",
     name: "Slough Ice Arena",
-    description: "Ice skating lessons at Slough Ice Rink.",
+    description: "Ice skating lessons.",
     image: "https://coachchantelle.app/chantelle-ice-skating-lessons.jpg",
     address: {
       "@type": "PostalAddress",
@@ -31,17 +31,11 @@ function SEO() {
       <title>
         Ice Skating Lessons in Slough | Coach Chantelle A&#39; Court
       </title>
-      <meta
-        name="description"
-        content="Private ice skating lessons in Slough. Join Chantelle A' Court at Slough Ice Arena—beginner to advanced!"
-      />
+      <meta name="description" content="Ice skating lessons in Slough." />
       <link rel="canonical" href="https://coachchantelle.app" />
 
       {/* Open Graph */}
-      <meta
-        property="og:title"
-        content="Ice Skating Lessons in Slough | Chantelle A' Court"
-      />
+      <meta property="og:title" content="Ice Skating Lessons in Slough" />
       <meta
         property="og:description"
         content="Private ice skating lessons in Slough. Beginner to advanced coaching at Slough Ice Arena."

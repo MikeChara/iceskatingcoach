@@ -5,8 +5,8 @@ export default function About() {
         <h1>Ice skating lessons in Slough</h1>
       </div>
       <p>
-        Hello, I'm Chantelle — a seasoned performer and passionate ice skating
-        coach offering lessons and training at Slough Ice Arena. All ages and
+        Hello, I'm Chantelle A'Court — a seasoned performer and passionate ice
+        skating coach offering ice skating lessons in Slough. All ages and
         experience levels welcome.
       </p>
       <p>

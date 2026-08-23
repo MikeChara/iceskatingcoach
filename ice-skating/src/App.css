@@ -208,7 +208,9 @@ body {
 .lazy-section {
   opacity: 0;
   transform: translateY(20px);
-  transition: opacity 0.6s ease-out 0.5s, transform 0.6s ease-out 0.5s;
+  transition:
+    opacity 0.6s ease-out 0.5s,
+    transform 0.6s ease-out 0.5s;
 }
 
 .lazy-section.visible {
@@ -303,6 +305,19 @@ body {
   margin: 40px 0 20px;
 }
 
+.FAQ-page {
+  width: 100%;
+  max-width: none;
+  margin: 60px auto;
+  padding: 0;
+}
+
+.FAQ-title {
+  text-align: center;
+  color: var(--accent-color);
+  margin: 40px 0 20px;
+}
+
 /* Link‑style buttons */
 .link-button {
   background: none;
@@ -317,4 +332,57 @@ body {
 }
 .link-button:hover {
   color: var(--accent-hover);
+}
+.FAQ-page {
+  width: 100%;
+  max-width: 900px;
+  margin: 60px auto;
+  padding: 0 20px;
+}
+
+.FAQ-title {
+  text-align: center;
+  color: var(--accent-color);
+  margin: 40px 0 20px;
+}
+
+.FAQ-page .section-container {
+  width: 100%;
+  margin: 30px auto;
+}
+
+.FAQ-page .section-container h1 {
+  margin-bottom: 0;
+}
+
+.FAQ-page .section-container h2 {
+  font-size: 1.4rem;
+  line-height: 1.4;
+  margin-bottom: 15px;
+  color: var(--accent-color);
+}
+
+.FAQ-page .section-container p {
+  font-size: 1rem;
+  line-height: 1.6;
+  margin-bottom: 15px;
+}
+
+.FAQ-page .section-container p:last-child {
+  margin-bottom: 0;
+}
+
+@media (max-width: 768px) {
+  .FAQ-page {
+    padding: 0 15px;
+  }
+
+  .FAQ-page .section-container {
+    padding: 25px 20px;
+    margin: 25px auto;
+  }
+
+  .FAQ-page .section-container h2 {
+    font-size: 1.2rem;
+  }
 }

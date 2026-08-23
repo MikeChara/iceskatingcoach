@@ -22,6 +22,10 @@ export default function Coaching({ OnNavigate }) {
       >
         How do I book a lesson?
       </button>
+      <br />
+      <button onClick={() => OnNavigate("FAQ")} className="link-button">
+        Frequently Asked Questions
+      </button>
     </div>
   );
 }
