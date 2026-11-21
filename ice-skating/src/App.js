@@ -90,10 +90,10 @@ const App = () => {
 
   return (
     <>
-      <SEO />
+      <SEO currentView={CurrentView} />
       <div className="app-container">
         <header className={`header ${Scrolled ? "scrolled" : ""}`}>
-          <h1 className="logo">Ice Skating Lessons with Chantelle A' Court</h1>
+          <div className="logo">Ice Skating Lessons with Chantelle A'Court</div>
           <nav className="nav-container">
             <div className={`nav-buttons ${MobileNavOpen ? "open" : ""}`}>
               <button onClick={() => navigateTo("main", "hero")}>Home</button>
@@ -125,8 +125,11 @@ const App = () => {
               fetchpriority="high"
             />
             <div className="hero-overlay">
-              <h1>Inspire Your Journey</h1>
-              <p>Unlock your potential</p>
+              <h1>Ice Skating Lessons in Slough</h1>
+              <p>
+                Private skating coach for beginners, children and adults at Slough
+                Ice Arena
+              </p>
               <button onClick={() => navigateTo("main", "about")}>
                 Learn ice skating
               </button>
@@ -172,9 +175,9 @@ const App = () => {
 
             {CurrentView === "bookingsPage" && (
               <div className="section-container">
-                <title className="section-header">
+                <h2 className="section-header">
                   Slough Ice Rink Ice Skating Lessons
-                </title>
+                </h2>
                 <Bookings />
               </div>
             )}

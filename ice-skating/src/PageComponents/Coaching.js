@@ -4,7 +4,7 @@ export default function Coaching({ OnNavigate }) {
   return (
     <div>
       <div className="section-header">
-        <h1>Coaching for any age or level of experience</h1>
+        <h2>Coaching for any age or level of experience</h2>
       </div>
       <p>
         Age is not a factor; I teach pupils of all ages. All that matters is a
@@ -15,6 +15,12 @@ export default function Coaching({ OnNavigate }) {
       </p>
       <p>
         We focus on your preferences, at your own pace, with one-to-one lessons.
+      </p>
+      <p>
+        Looking for an ice skating coach in Slough? Private lessons are available
+        for children and adult skaters, complete beginners, improvers and skaters
+        working towards their next certified level. Coaching can focus on confidence,
+        skating basics, technique or a particular skill.
       </p>
       <button
         onClick={() => OnNavigate("bookingsPage")}

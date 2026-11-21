@@ -178,7 +178,9 @@ body {
   background-color: rgba(255, 255, 255, 0.9); /* Default background */
 }
 
-.section-container h1 {
+.section-container h1,
+.section-container .section-header h2,
+.section-container > h2.section-header {
   font-size: 2rem;
   margin-bottom: 20px;
   color: var(--accent-color);
@@ -192,7 +194,9 @@ body {
   background-color: #f0f0f0;
 }
 
-.section-container h1 {
+.section-container h1,
+.section-container .section-header h2,
+.section-container > h2.section-header {
   font-size: 2rem;
   margin-bottom: 20px;
   color: var(--accent-color);

@@ -1,9 +1,7 @@
 export default function Bookings() {
   return (
     <div>
-      <div className="section-header">
-        <h1>Booking an ice skating lesson</h1>
-      </div>
+      <div className="section-header"></div>
       <div>
         <p>Currently my only available timeslots are Friday and Sunday.</p>
         <p>Pricing: £30 for 30 minutes, discounted to £50 for a full hour.</p>

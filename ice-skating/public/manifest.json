@@ -1,25 +1,17 @@
 {
-  "short_name": "CoachChantelle",
-  "name": "Ice Skating Lessons with Chantelle",
+  "short_name": "Coach Chantelle",
+  "name": "Coach Chantelle Ice Skating Lessons",
+  "description": "Private ice skating lessons in Slough with Coach Chantelle.",
   "icons": [
     {
       "src": "skate-fav.ico",
-      "sizes": "512x512",
+      "sizes": "48x48 72x72 96x96 128x128 192x192 512x512",
       "type": "image/x-icon"
     }
   ],
-  "start_url": ".",
+  "start_url": "/",
+  "scope": "/",
   "display": "standalone",
   "theme_color": "#000000",
-  "background_color": "#ffffff",
-  "screenshots": [
-    {
-      "src": "https://coachchantelle.app/chantelle-ice-skating-lessons.jpg",
-      "type": "image/jpg"
-    },
-    {
-      "src": "https://coachchantelle.app/chantelle-ice-skating-coach-hero.jpg",
-      "type": "image/jpg"
-    }
-  ]
+  "background_color": "#ffffff"
 }

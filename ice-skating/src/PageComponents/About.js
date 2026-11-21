@@ -2,12 +2,13 @@ export default function About() {
   return (
     <>
       <div className="section-header">
-        <h1>Ice skating lessons in Slough</h1>
+        <h2>Ice skating lessons in Slough</h2>
       </div>
       <p>
-        Hello, I'm Chantelle A'Court — a seasoned performer and passionate ice
-        skating coach offering ice skating lessons in Slough. All ages and
-        experience levels welcome.
+        Hello, I'm Chantelle A'Court — an experienced skating coach offering
+        private ice skating lessons in Slough for beginners, children, adults
+        and advanced skaters. Lessons take place at Slough Ice Arena and suit
+        every experience level.
       </p>
       <p>
         I've been on the ice for most of my life, many of them at professional
