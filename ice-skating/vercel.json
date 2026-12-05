@@ -1,13 +1,21 @@
 {
   "$schema": "https://openapi.vercel.sh/vercel.json",
+  "framework": "vite",
+  "buildCommand": "npm run build",
+  "outputDirectory": "build",
   "images": {
-    "sizes": [640, 1080],
+    "sizes": [
+      640,
+      1080
+    ],
     "localPatterns": [
       {
         "pathname": "^/Media/.*$"
       }
     ],
-    "formats": ["image/webp"]
+    "formats": [
+      "image/webp"
+    ]
   },
   "headers": [
     {
@@ -17,12 +25,20 @@
           "key": "Cache-Control",
           "value": "public, max-age=31536000, immutable"
         },
-        { "key": "Access-Control-Allow-Origin", "value": "*" }
+        {
+          "key": "Access-Control-Allow-Origin",
+          "value": "*"
+        }
       ]
     },
     {
       "source": "/robots.txt",
-      "headers": [{ "key": "Cache-Control", "value": "public, max-age=3600" }]
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=3600"
+        }
+      ]
     }
   ]
 }

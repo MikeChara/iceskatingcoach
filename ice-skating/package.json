@@ -4,30 +4,19 @@
   "private": true,
   "dependencies": {
     "@tanstack/react-query": "^5.101.4",
-    "@testing-library/jest-dom": "^5.17.0",
-    "@testing-library/react": "^13.4.0",
-    "@testing-library/user-event": "^13.5.0",
-    "nodemon": "^2.0.22",
     "react": "^18.3.1",
     "react-dom": "^18.3.1",
     "react-helmet": "^6.1.0",
     "react-helmet-async": "^2.0.5",
     "react-icons": "^5.7.0",
-    "react-router-dom": "^7.18.1",
-    "react-scripts": "5.0.1",
+    "react-router-dom": "^7.18.7",
     "web-vitals": "^2.1.4"
   },
   "scripts": {
-    "start": "react-scripts start",
-    "build": "react-scripts build",
-    "test": "react-scripts test",
-    "eject": "react-scripts eject"
-  },
-  "eslintConfig": {
-    "extends": [
-      "react-app",
-      "react-app/jest"
-    ]
+    "start": "vite",
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
   },
   "browserslist": {
     "production": [
@@ -42,6 +31,8 @@
     ]
   },
   "devDependencies": {
-    "@vercel/static-build": "^2.11.10"
-  }
+    "@vitejs/plugin-react": "^6.3.1",
+    "vite": "^8.4.1"
+  },
+  "type": "module"
 }

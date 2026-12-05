@@ -14,14 +14,16 @@ const New = lazy(() => import("./PageComponents/New"));
 //const About = lazy(() => import("./PageComponents/About"));
 
 const IMAGE_ARRAY = importAllImages(
-  require.context("./Media", false, /\.(png|jpe?g|svg)$/),
+  import.meta.glob("./Media/*.{png,jpg,jpeg,svg}", {
+    eager: true,
+    import: "default",
+  }),
 );
 
-function importAllImages(r) {
-  return r.keys().map((fileName) => {
-    const src = r(fileName);
-    const alt = fileName
-      .replace("./", "")
+function importAllImages(images) {
+  return Object.entries(images).map(([filePath, src]) => {
+    const alt = filePath
+      .replace("./Media/", "")
       .replace(/\.[^/.]+$/, "")
       .replace(/-/g, " ");
     return { src, alt };
